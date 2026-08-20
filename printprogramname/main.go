@@ -7,7 +7,7 @@ import (
 )
 
 func main() {
-	program := os.Args[0]
+	program := []rune (os.Args[0])
 	start := 0
 
 	for i := 0; i < len(program); i++ {
@@ -16,7 +16,7 @@ func main() {
 		}
 	}
 	for i := start; i < len(program); i++ {
-		z01.PrintRune(rune(program[i]))
+		z01.PrintRune(program[i])
 	}
 	z01.PrintRune('\n')
 }
