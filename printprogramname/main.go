@@ -7,7 +7,7 @@ import (
 )
 
 func main() {
-	program := []rune (os.Args[0])
+	program := []rune(os.Args[0])
 	start := 0
 
 	for i := 0; i < len(program); i++ {
