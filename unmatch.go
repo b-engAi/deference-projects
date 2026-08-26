@@ -1,7 +1,5 @@
 package piscine
 
-import "fmt"
-
 func Unmatch(a []int) int {
 	for i := 0; i < len(a); i++ {
 		count := 0
