@@ -14,8 +14,8 @@ func DescendComb() {
 
 			}
 			if a != 1 || b != 0 {
-				z01.PrintRune(' ')
 				z01.PrintRune(',')
+				z01.PrintRune(' ')
 			}
 		}
 	}
