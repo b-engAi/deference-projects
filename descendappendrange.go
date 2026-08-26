@@ -1,7 +1,7 @@
 package piscine
 
 func DescendAppendRange(max, min int) []int {
-	if min > max {
+	if min >= max {
 		return []int{}
 	}
 	var rs []int
