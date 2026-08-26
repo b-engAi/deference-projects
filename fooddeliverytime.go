@@ -1,6 +1,4 @@
-package main
-
-import "fmt"
+package piscine
 
 type food struct {
 	preptime int
@@ -18,11 +16,4 @@ func FoodDeliveryTime(order string) int {
 		return 404
 	}
 	return fod.preptime
-}
-
-func main() {
-	fmt.Println(FoodDeliveryTime("burger"))
-	fmt.Println(FoodDeliveryTime("cips"))
-	fmt.Println(FoodDeliveryTime("nuggets"))
-	fmt.Println(FoodDeliveryTime("burger") + FoodDeliveryTime("chips") + FoodDeliveryTime("nuggets"))
 }
