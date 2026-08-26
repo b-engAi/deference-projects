@@ -13,5 +13,5 @@ func Abort(a, b, c, d, e int) int {
 			}
 		}
 	}
-	return numb[len(numb)/2]
+	return numb[2]
 }
