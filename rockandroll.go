@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func RockAndRoll(n int) string {
 	if n%2 == 0 && n%3 == 0 {
