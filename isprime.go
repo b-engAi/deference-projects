@@ -1,5 +1,7 @@
 package piscine
 
+import "fmt"
+
 func isprimerecursive(nb, div int) bool {
 	if nb < 2 {
 		return false
@@ -13,4 +15,7 @@ func isprimerecursive(nb, div int) bool {
 
 func IsPrime(nb int) bool {
 	return isprimerecursive(nb, 2)
+}
+func main() {
+	fmt.Print(IsPrime(2))
 }
